@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsDannyHub&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=00ffff&point=ffffff&hide_border=true&radius=10" alt="ItsDannyHub's Activity Graph" width="100%" />
-</p> 
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ItsDannyHub&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=00ffff&point=ffffff&area=true&hide_border=true&radius=10" alt="ItsDannyHub's Activity Graph" width="100%" />
+</p>
 
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
@@ -47,40 +47,40 @@
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/rust/white" alt="Rust" width="40" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,rust&theme=dark" alt="Programming Languages" />
 </p>
 
 <h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
+  <img src="https://skillicons.dev/icons?i=vue,html,css&theme=dark" alt="Frontend" />
 </p>
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
+  <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Backend" />
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+  <img src="https://skillicons.dev/icons?i=git,vscode,figma&theme=dark" alt="Tools" />
 </p>
 
+<br/>
+
 <p align="center">
-  <img src="https://stats.pphat.top/languages?username=ItsDannyHub&v=2" alt="CyberPunk Top Languages" width="100%" />
+  <a href="https://github.com/ItsDannyHub?tab=repositories">
+    <img src="top-languages-space.svg" alt="CyberPunk Top Languages" width="100%" />
+  </a>
 </p>
 
 ## 🔗 Connect with Me
 <p align="center">
   <a href="mailto:daniyal034@atomicmail.io">
-    <img align="center" src="https://img.shields.io/badge/Email-00FFFF?style=for-the-badge&logo=maildotru&logoColor=0d1117" alt="Danny's Email" />
+    <img src="https://img.shields.io/badge/EMAIL-daniyal034%40atomicmail.io-0d1117?style=for-the-badge&logo=minutemailer&logoColor=0d1117&labelColor=00FFFF" alt="Danny's Email" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/ItsDannyHub">
+    <img src="https://img.shields.io/badge/GITHUB-ItsDannyHub-0d1117?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=00FFFF" alt="Danny's GitHub" />
   </a>
 </p>
 
