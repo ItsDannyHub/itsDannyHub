@@ -74,9 +74,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ItsDannyHub">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ItsDannyHub&langs_count=8&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00ffff&text_color=c9d1d9&hide_border=true&border_radius=10" alt="Top Languages" />
-  </a>
+  <img src="https://stats.pphat.top/languages?username=ItsDannyHub&v=2" alt="CyberPunk Top Languages" width="100%" />
 </p>
 
 ## 🔗 Connect with Me
