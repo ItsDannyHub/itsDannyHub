@@ -1,10 +1,15 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Danny</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" height="32px" width="32px" alt="Linux"> I'm Danny</h1>
 <h3 align="center">CS Student | Bots, AI & Automation</h3>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=ItsDannyHub">
-    <img src="https://komarev.com/ghpvc/?username=ItsDannyHub&label=Profile%20views&color=00FFFF&style=flat-square" alt="ItsDannyHub's profile views" />
+ <a href="https://komarev.com/ghpvc/?username=ItsDannyHub"><img src="https://komarev.com/ghpvc/?username=ItsDannyHub&label=Profile%20views&color=161b22&style=flat-square" alt="ItsDannyHub's profile views" /></a>
   </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/OS-Linux-161b22?style=flat-square&logo=linux&logoColor=00FFFF" alt="OS: Linux" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Host-127.0.0.1-161b22?style=flat-square&logo=gnubash&logoColor=00FFFF" alt="Host: 127.0.0.1" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-Bots%20%26%20AI-161b22?style=flat-square&logo=telegram&logoColor=00FFFF" alt="Focus: Bots & AI" />
 </p>
 
 <img src="https://i.pinimg.com/originals/ad/fc/cd/adfccd6a72515359c1c283f912b67616.gif" alt="Banner" width="100%" />
@@ -47,22 +52,30 @@
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,cpp,rust&theme=dark" alt="Programming Languages" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/white" alt="Rust" width="40" />
 </p>
 
 <h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,html,css&theme=dark" alt="Frontend" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
 </p>
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Backend" />
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,vscode,figma&theme=dark" alt="Tools" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
 </p>
 
 <br/>
