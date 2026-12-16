@@ -37,7 +37,7 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ItsDannyHub&theme=tokyo-night&bg_color=0d1117&color=c9d1d9&line=00ffff&point=ffffff&hide_border=true&radius=10" alt="ItsDannyHub's Activity Graph" width="100%" />
-</p>
+</p> 
 
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
