@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+  <defs>
+    <radialGradient id="spaceBg" cx="42%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0a1f33" />
+      <stop offset="55%" stop-color="#07111e" />
+      <stop offset="100%" stop-color="#04080f" />
+    </radialGradient>
+
+    <radialGradient id="nebulaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ffff" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#0077ff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="planetGrad" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#38f9ff" />
+      <stop offset="40%" stop-color="#0b729c" />
+      <stop offset="80%" stop-color="#062942" />
+      <stop offset="100%" stop-color="#031221" />
+    </radialGradient>
+
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ffff" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00ffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c1a2e" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#060d18" stop-opacity="0.95" />
+    </linearGradient>
+
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00ffff" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="2" y="2" width="896" height="456" rx="14" fill="url(#spaceBg)" stroke="#133852" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="456" rx="14" fill="url(#cyberGrid)" />
+
+  
+  <circle cx="365" cy="230" r="220" fill="url(#nebulaGlow)" />
+
+  
+  <text x="26" y="32" fill="#00ffff" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="11" letter-spacing="2" opacity="0.85">NODE :: ITSDANNYHUB</text>
+  <text x="874" y="32" fill="#7dd3fc" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="11" letter-spacing="2" text-anchor="end" opacity="0.75">SYS // LANGUAGE TELEMETRY</text>
+  <line x1="24" y1="42" x2="876" y2="42" stroke="#00ffff" stroke-opacity="0.18" stroke-width="1" />
+
+  
+  <g fill="#ffffff">
+    <circle cx="90" cy="70" r="1.4" opacity="0.8"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite" /></circle>
+    <circle cx="240" cy="48" r="1" opacity="0.6" />
+    <circle cx="465" cy="34" r="1.5" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite" /></circle>
+    <circle cx="620" cy="82" r="1.2" opacity="0.6" />
+    <circle cx="810" cy="78" r="1.6" opacity="0.8"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.7s" repeatCount="indefinite" /></circle>
+    <circle cx="75" cy="340" r="1.3" opacity="0.7" />
+    <circle cx="130" cy="410" r="1.1" opacity="0.5"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.8s" repeatCount="indefinite" /></circle>
+    <circle cx="385" cy="425" r="1.5" opacity="0.7" />
+    <circle cx="605" cy="415" r="1.2" opacity="0.6" />
+    <circle cx="845" cy="410" r="1.4" opacity="0.8"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.4s" repeatCount="indefinite" /></circle>
+    <circle cx="315" cy="110" r="1" opacity="0.5" />
+    <circle cx="570" cy="215" r="1.3" opacity="0.7" />
+  </g>
+
+  
+  <g transform="translate(68, 92)">
+    <animateTransform attributeName="transform" type="translate" values="68,92; 68,80; 68,92" dur="4s" repeatCount="indefinite" />
+    <path d="M12 0 C18 10 20 20 18 30 L6 30 C4 20 6 10 12 0 Z" fill="#0ea5e9" stroke="#38f9ff" stroke-width="1" />
+    <circle cx="12" cy="14" r="3.2" fill="#061626" stroke="#00ffff" stroke-width="1" />
+    <path d="M6 24 L0 32 L6 30 Z M18 24 L24 32 L18 30 Z" fill="#0284c7" />
+    <path d="M9 31 L12 40 L15 31 Z" fill="#00ffff" opacity="0.85">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="0.5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  
+  <g transform="translate(718, 68)">
+    <animateTransform attributeName="transform" type="translate" values="718,68; 728,62; 718,68" dur="5s" repeatCount="indefinite" />
+    <ellipse cx="22" cy="14" rx="20" ry="6" fill="#0e7490" stroke="#00ffff" stroke-width="1" />
+    <path d="M12 12 C12 4 32 4 32 12" fill="#38bdf8" fill-opacity="0.55" stroke="#7dd3fc" stroke-width="1" />
+    <circle cx="12" cy="14" r="1.5" fill="#00ffff" />
+    <circle cx="22" cy="15.5" r="1.5" fill="#00ffff" />
+    <circle cx="32" cy="14" r="1.5" fill="#00ffff" />
+  </g>
+
+  
+  <g transform="translate(365, 230)">
+    <circle r="158" fill="none" stroke="#00ffff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="45s" repeatCount="indefinite" />
+    </circle>
+    <circle r="112" fill="none" stroke="#00ffff" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite" />
+    </circle>
+    <circle r="80" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" />
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
+      <path d="M 0 0 L 156 0 A 156 156 0 0 1 135 78 Z" fill="url(#radarSweep)" />
+      <line x1="0" y1="0" x2="156" y2="0" stroke="#00ffff" stroke-opacity="0.65" stroke-width="1.2" />
+    </g>
+  </g>
+
+  
+  <g stroke-width="1.2" stroke-dasharray="3 3" opacity="0.65">
+    <line x1="365" y1="230" x2="505" y2="108" stroke="#38bdf8" />
+    <line x1="365" y1="230" x2="235" y2="118" stroke="#facc15" />
+    <line x1="365" y1="230" x2="178" y2="230" stroke="#f59e0b" />
+    <line x1="365" y1="230" x2="245" y2="345" stroke="#fb7185" />
+    <line x1="365" y1="230" x2="495" y2="345" stroke="#a855f7" />
+  </g>
+
+  
+  <g transform="translate(365, 230)">
+    <circle r="60" fill="#00ffff" opacity="0.16" filter="url(#softGlow)" />
+    <circle r="56" fill="url(#planetGrad)" stroke="#38f9ff" stroke-opacity="0.55" stroke-width="1.2" />
+    
+    <ellipse rx="84" ry="16" fill="none" stroke="#00ffff" stroke-opacity="0.35" stroke-width="1.2" transform="rotate(-12)" />
+    <rect x="-52" y="-12" width="104" height="24" rx="12" fill="#041524" fill-opacity="0.72" stroke="#00ffff" stroke-opacity="0.45" stroke-width="1" />
+    <text x="0" y="4" fill="#00ffff" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" letter-spacing="0.8" filter="url(#cyanGlow)">TOP LANGUAGES</text>
+  </g>
+
+  
+  <g transform="translate(475, 62)">
+    <rect width="136" height="58" rx="6" fill="url(#hudBg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+    <path d="M0 10 L0 0 L10 0 M126 0 L136 0 L136 10 M0 48 L0 58 L10 58 M126 58 L136 58 L136 48" fill="none" stroke="#00ffff" stroke-width="2" />
+    <text x="68" y="25" fill="#e2f1ff" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13.5" font-weight="bold" text-anchor="middle">TypeScript</text>
+    <text x="68" y="45" fill="#38bdf8" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13" font-weight="bold" text-anchor="middle">32%</text>
+  </g>
+
+  
+  <g transform="translate(152, 68)">
+    <rect width="122" height="58" rx="6" fill="url(#hudBg)" stroke="#facc15" stroke-opacity="0.45" stroke-width="1" />
+    <path d="M0 10 L0 0 L10 0 M112 0 L122 0 L122 10 M0 48 L0 58 L10 58 M112 58 L122 58 L122 48" fill="none" stroke="#facc15" stroke-width="2" />
+    <text x="61" y="25" fill="#fef9c3" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Python</text>
+    <text x="61" y="45" fill="#facc15" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13" font-weight="bold" text-anchor="middle">26%</text>
+  </g>
+
+  
+  <g transform="translate(52, 201)">
+    <rect width="128" height="58" rx="6" fill="url(#hudBg)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1" />
+    <path d="M0 10 L0 0 L10 0 M118 0 L128 0 L128 10 M0 48 L0 58 L10 58 M118 58 L128 58 L128 48" fill="none" stroke="#f59e0b" stroke-width="2" />
+    <text x="64" y="25" fill="#fef3c7" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13.5" font-weight="bold" text-anchor="middle">JavaScript</text>
+    <text x="64" y="45" fill="#fbbf24" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13" font-weight="bold" text-anchor="middle">18%</text>
+  </g>
+
+  
+  <g transform="translate(168, 342)">
+    <rect width="118" height="58" rx="6" fill="url(#hudBg)" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1" />
+    <path d="M0 10 L0 0 L10 0 M108 0 L118 0 L118 10 M0 48 L0 58 L10 58 M108 58 L118 58 L118 48" fill="none" stroke="#fb7185" stroke-width="2" />
+    <text x="59" y="25" fill="#ffe4e6" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Rust</text>
+    <text x="59" y="45" fill="#fb7185" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13" font-weight="bold" text-anchor="middle">14%</text>
+  </g>
+
+  
+  <g transform="translate(465, 342)">
+    <rect width="118" height="58" rx="6" fill="url(#hudBg)" stroke="#a855f7" stroke-opacity="0.5" stroke-width="1" />
+    <path d="M0 10 L0 0 L10 0 M108 0 L118 0 L118 10 M0 48 L0 58 L10 58 M108 58 L118 58 L118 48" fill="none" stroke="#a855f7" stroke-width="2" />
+    <text x="59" y="25" fill="#f3e8ff" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13.5" font-weight="bold" text-anchor="middle">C++</text>
+    <text x="59" y="45" fill="#c084fc" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="13" font-weight="bold" text-anchor="middle">10%</text>
+  </g>
+
+  
+  <g transform="translate(642, 138)">
+    <rect width="232" height="218" rx="10" fill="url(#hudBg)" stroke="#1e4976" stroke-width="1.3" />
+    <path d="M0 14 L0 0 L14 0 M218 0 L232 0 L232 14 M0 204 L0 218 L14 218 M218 218 L232 218 L232 204" fill="none" stroke="#00ffff" stroke-width="2" />
+
+    <text x="16" y="28" fill="#00ffff" font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="12.5" font-weight="bold" letter-spacing="1.2">TOP 5 LANGUAGES</text>
+
+    
+    <rect x="16" y="40" width="200" height="7" rx="3.5" fill="#0f2136" />
+    <rect x="16" y="40" width="64" height="7" rx="3.5" fill="#38bdf8" />
+    <rect x="80" y="40" width="52" height="7" fill="#facc15" />
+    <rect x="132" y="40" width="36" height="7" fill="#f59e0b" />
+    <rect x="168" y="40" width="28" height="7" fill="#fb7185" />
+    <rect x="196" y="40" width="20" height="7" rx="3.5" fill="#a855f7" />
+
+    
+    <g font-family="&#39;Fira Code&#39;, &#39;Segoe UI&#39;, monospace" font-size="12.5">
+      <circle cx="22" cy="76" r="4" fill="#38bdf8" />
+      <text x="34" y="80" fill="#e2e8f0">1. TypeScript</text>
+      <text x="216" y="80" fill="#38bdf8" text-anchor="end" font-weight="bold">32%</text>
+
+      <circle cx="22" cy="105" r="4" fill="#facc15" />
+      <text x="34" y="109" fill="#e2e8f0">2. Python</text>
+      <text x="216" y="109" fill="#facc15" text-anchor="end" font-weight="bold">26%</text>
+
+      <circle cx="22" cy="134" r="4" fill="#f59e0b" />
+      <text x="34" y="138" fill="#e2e8f0">3. JavaScript</text>
+      <text x="216" y="138" fill="#fbbf24" text-anchor="end" font-weight="bold">18%</text>
+
+      <circle cx="22" cy="163" r="4" fill="#fb7185" />
+      <text x="34" y="167" fill="#e2e8f0">4. Rust</text>
+      <text x="216" y="167" fill="#fb7185" text-anchor="end" font-weight="bold">14%</text>
+
+      <circle cx="22" cy="192" r="4" fill="#a855f7" />
+      <text x="34" y="196" fill="#e2e8f0">5. C++</text>
+      <text x="216" y="196" fill="#c084fc" text-anchor="end" font-weight="bold">10%</text>
+    </g>
+  </g>
+</svg>
